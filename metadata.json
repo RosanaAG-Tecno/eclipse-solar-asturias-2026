@@ -1,0 +1,6 @@
+{
+  "name": "Eclipse Solar Asturias 2026",
+  "description": "Aplicación interactiva sobre el eclipse solar total del 12 de agosto de 2026 para Oviedo (Asturias) con simulador, cuenta atrás, orientación, seguridad, tiempo y noticias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

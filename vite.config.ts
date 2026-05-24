@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/eclipse-solar-asturias-2026/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
